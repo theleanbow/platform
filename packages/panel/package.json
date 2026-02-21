@@ -39,7 +39,7 @@
   },
   "dependencies": {
     "@hcengineering/ui": "workspace:^0.7.0",
-    "svelte": "^4.2.20",
+    "svelte": "^5.53.2",
     "@hcengineering/platform": "^0.7.17",
     "@hcengineering/core": "^0.7.21",
     "@hcengineering/chunter": "workspace:^0.7.0",
