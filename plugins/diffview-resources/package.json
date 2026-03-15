@@ -38,7 +38,7 @@
     "svelte-eslint-parser": "^0.33.1"
   },
   "dependencies": {
-    "svelte": "^4.2.20",
+    "svelte": "^5.53.12",
     "@hcengineering/core": "^0.7.21",
     "@hcengineering/platform": "^0.7.17",
     "@hcengineering/presentation": "workspace:^0.7.0",
